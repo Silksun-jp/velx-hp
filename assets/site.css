@@ -1075,3 +1075,6 @@ body.has-biz-notice .page-pad { padding-top: 20px; }
   .bc-months { grid-template-columns: 1fr; }
   .bc-table td { height: 36px; }
 }
+
+.features-grid.motor-2col { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 1024px) { .features-grid.motor-2col { grid-template-columns: 1fr; } }

@@ -108,49 +108,96 @@
       <div style="margin-top:20px;text-align:center;"><img src="images/controlunit.webp" alt="コントロールユニット" class="img-limit" style="max-width:210px;"><div class="imgcap">コントロールユニット（スピード表示・カウント表示）</div></div>
     </div>
   </div>
-  <div class="subh">手動と上刃半自動の切替</div>
-  <p class="crk-p reveal">本体上部の切替用ロックで駆動ギアを「外す／噛ませる」だけで、手動と上刃基板送り半自動を切り替えられます。ギアを外すと手動、ギアを噛ませると上刃がモーターで回転して基板を送ります。同じ条件のカットを長時間続ける工程は半自動で、条件の異なる基板を扱うときは手動でと、作業内容に合わせてその場で使い分けができます。</p>
-  <div class="two-col reveal" style="margin-top:24px;">
-    <div class="dwg-card"><img src="images/motor-gear-off.webp" alt="ギアを外した状態（手動）" class="img-limit" style="max-width:300px;"><div class="imgcap">ギアを外す → 手動</div></div>
-    <div class="dwg-card"><img src="images/motor-gear-on.webp" alt="ギアを噛ませた状態（上刃が回転）" class="img-limit" style="max-width:300px;"><div class="imgcap">ギアを噛ませる → 上刃が回転して基板を送る（半自動）</div></div>
+  <div class="subh">上刃半自動の特長</div>
+  <div class="features-grid reveal" style="margin-top:16px;">
+    <div class="feat-card">
+      <div class="feat-num">01</div>
+      <div class="feat-title">作業効率が上がる</div>
+      <p class="crk-p" style="margin-top:10px;">捨て基板だけを切り落とすなど、同じ条件のカットが長く続く工程で効果を発揮します。上刃の送りをモーターに任せることで、作業者の負担と作業時間を減らせます。</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-num">02</div>
+      <div class="feat-title">手動と半自動を1台で</div>
+      <p class="crk-p" style="margin-top:10px;">切替用ロックで駆動ギアを外す・噛ませるだけで、手動と上刃半自動を切り替えられます。条件の違う基板は手動、量産のカットは半自動と、その場で使い分けができます。</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-num">03</div>
+      <div class="feat-title">上刃が基板を送る</div>
+      <p class="crk-p" style="margin-top:10px;">ギアを噛ませると上刃がモーターで回転し、V溝に沿って基板を送りながらカットします。ギアを外せば、従来どおり手で送る手動機として使えます。</p>
+    </div>
   </div>
-  <div class="features-grid reveal" style="grid-template-columns:repeat(2,1fr);margin-top:32px;">
+
+  <div class="subh">半自動カットの手順</div>
+  <div class="features-grid reveal" style="margin-top:16px;">
+    <div class="feat-card">
+      <div class="feat-num">STEP 1</div>
+      <div class="feat-title">電源を入れて速度を合わせる</div>
+      <p class="crk-p" style="margin-top:10px;">電源スイッチを入れ、コントロールユニットで上刃の送り速度を調整します（目安は設定値15前後）。</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-num">STEP 2</div>
+      <div class="feat-title">下刃を手前に戻す</div>
+      <p class="crk-p" style="margin-top:10px;">本体のストッパーを外し、下刃を手前いっぱいまで引き戻します。</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-num">STEP 3</div>
+      <div class="feat-title">基板をセットして押す</div>
+      <p class="crk-p" style="margin-top:10px;">基板のV溝を上刃に合わせてセットし、左側のハンドルをゆっくり押します。標準的なV溝の基板なら、片道でカットが終わります。</p>
+    </div>
+  </div>
+  <div class="note-box reveal">上刃は往路で右回りに回転し、奥側のセンサーで折り返すと左回りに切り替わります（往復で1工程）。V溝の残り厚が大きい基板など、片道で切り切れない場合は往復でカットを完了します。本番の前に、必ずサンプル基板でカットの状態をご確認ください。</div>
+
+  <div class="subh">各部の紹介</div>
+  <p class="crk-p reveal">出荷時は「手動」に設定されています（駆動ギアは外れた状態）。半自動で使うときは、切替用ロックを操作してギアを噛ませてください。</p>
+  <div class="dwg-grid reveal" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:20px;">
+    <div class="dwg-card"><img src="images/controlunit.webp" alt="コントロールユニット" class="img-limit" style="max-width:220px;"><div class="imgcap">コントロールユニット（速度調整・カウント表示）</div></div>
+    <div class="dwg-card"><img src="images/motor-gear-off.webp" alt="ギアを外した状態（手動）" class="img-limit" style="max-width:300px;"><div class="imgcap">ギアを外した状態 → 手動（出荷時）</div></div>
+    <div class="dwg-card"><img src="images/motor-gear-on.webp" alt="ギアを噛ませた状態（上刃が回転）" class="img-limit" style="max-width:300px;"><div class="imgcap">ギアを噛ませた状態 → 上刃が回転して基板を送る（半自動）</div></div>
+  </div>
+
+  <div class="features-grid motor-2col reveal" style="margin-top:32px;">
     <div class="feat-card">
       <div class="feat-num">MANUAL</div>
-      <div class="feat-title">手動モードの特長</div>
+      <div class="feat-title">手動モードが向いている作業</div>
       <ul class="model-specs" style="margin-top:12px;">
-        <li>カット時のスピードを手元でコントロールできる</li>
-        <li>カット作業を随時中断できる</li>
-        <li>カット時の抵抗を手で感じ取れる</li>
-        <li>基板の大きさに合わせてカットストロークを変えられる</li>
+        <li>カットの速さを手元で加減したいとき</li>
+        <li>途中で止めて状態を確かめながら切りたいとき</li>
+        <li>切るときの抵抗を手で感じ取りたいとき</li>
+        <li>基板の大きさに合わせてストロークを変えたいとき</li>
       </ul>
     </div>
     <div class="feat-card">
       <div class="feat-num">SEMI-AUTO</div>
-      <div class="feat-title">上刃半自動モードの特長</div>
+      <div class="feat-title">上刃半自動が向いている作業</div>
       <ul class="model-specs" style="margin-top:12px;">
-        <li>捨て基板のみのカットなど、同じ作業が長時間続く場合の作業効率が上がる</li>
-        <li>上刃の送り速度をコントロールユニットの High／Low で調整できる</li>
-        <li>デジタルカウント計でカット数を管理できる（1〜9999、Reset で 0 に初期化）</li>
+        <li>捨て基板のカットなど、同じ作業を長時間続けるとき</li>
+        <li>送り速度を一定にそろえたいとき</li>
+        <li>カット数をデジタルカウントで管理したいとき</li>
       </ul>
     </div>
   </div>
-  <div class="subh">電源・消費電力（EM260M／EM360M／EM460M 共通）</div>
+
+  <div class="subh">コントロールユニット・電源（EM260M／EM360M／EM460M 共通）</div>
   <table class="stbl reveal" style="max-width:720px;">
+    <tr><th>カウント表示</th><td>デジタル 1〜9999（リセットボタンで0に戻ります）</td></tr>
+    <tr><th>速度調整</th><td>コントロールユニットで調整</td></tr>
     <tr><th>電源</th><td>AC100〜240V</td></tr>
-    <tr><th>電源ユニット</th><td>SMPS 50W（DC24V）</td></tr>
-    <tr><th>消費電力</th><td>停止時 4W／無負荷時 15W／負荷時 25W</td></tr>
+    <tr><th>電源ユニット</th><td>スイッチング電源 50W（DC24V）</td></tr>
+    <tr><th>消費電力</th><td>待機時 4W／無負荷時 15W／カット時 25W</td></tr>
   </table>
-  <div class="subh">機種の違い</div>
-  <table class="stbl reveal" style="max-width:720px;">
-    <tr><th>機種</th><th>カットMAX</th><th>下刃</th></tr>
-    <tr><td>EM260M</td><td>260mm</td><td>EML26 系</td></tr>
-    <tr><td>EM360M</td><td>360mm</td><td>EML36 系</td></tr>
-    <tr><td>EM460M</td><td>460mm</td><td>EML46 系（2枚1組）</td></tr>
-    <tr><td>EM500M</td><td>500mm</td><td>EML5020（2枚1組）・受注製作</td></tr>
-    <tr><td>EM600M</td><td>600mm</td><td>EML60 系（2枚1組）・受注製作</td></tr>
+
+  <div class="subh">機種一覧</div>
+  <div style="overflow-x:auto;">
+  <table class="stbl reveal" style="max-width:920px;">
+    <tr><th>機種</th><th>カットMAX</th><th>上刃</th><th>下刃の長さ</th><th>外形（W×D×H mm）</th><th>重量（手動機／モーター付き）</th></tr>
+    <tr><td>EM260M</td><td>260mm</td><td>Φ160.3×1.5mm</td><td>270mm</td><td>600×645×432</td><td>34kg／37kg</td></tr>
+    <tr><td>EM360M</td><td>360mm</td><td>Φ160.3×1.5mm</td><td>370mm</td><td>600×816.5×439</td><td>37kg／39kg</td></tr>
+    <tr><td>EM460M</td><td>460mm</td><td>Φ160.3×1.5mm</td><td>235mm×2枚</td><td>600×1,018×430</td><td>39kg／42kg</td></tr>
+    <tr><td>EM500M</td><td>500mm</td><td>Φ160.3×1.5mm</td><td>2枚1組</td><td colspan="2">受注製作（仕様はお問い合わせください）</td></tr>
+    <tr><td>EM600M</td><td>600mm</td><td>Φ160.3×1.5mm</td><td>2枚1組</td><td colspan="2">受注製作（仕様はお問い合わせください）</td></tr>
   </table>
-  <p class="crk-p" style="margin-top:12px;">上刃（EMD16 系）・モーター・切替機構・コントロールユニット・電力仕様は EM260M／EM360M／EM460M で共通です。受注製作の EM500M・EM600M の仕様はお問い合わせください。</p>
+  </div>
+  <p class="crk-p" style="margin-top:12px;">上刃（EMD16 系）・モーター・切替機構・コントロールユニット・電源の仕様は EM260M／EM360M／EM460M で共通です。</p>
   <div class="subh">外形図</div>
   <div class="dwg-grid">
     <div class="dwg-card reveal"><div class="dwg-head"><span class="dwg-model">EM260M</span><span class="dwg-note">外形図（単位：mm）　※無断転載を禁じます</span></div><img src="images/dwg-em260m.webp" alt="EM260M 外形図（単位：mm）" style="max-width:880px;margin:0 auto;"></div>
